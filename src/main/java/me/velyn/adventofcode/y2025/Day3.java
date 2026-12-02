@@ -7,7 +7,7 @@ import org.apache.commons.lang3.math.*;
 
 import picocli.CommandLine.*;
 
-@Command(name = "day1")
+@Command(name = "day3")
 public class Day3 implements Puzzle2025<Integer, Long> {
 
     @Option(names = {"-f", "--file"},

@@ -6,7 +6,8 @@ import picocli.CommandLine.Command;
         name = "2026",
         subcommands = {
                 Day1.class,
-                Day2.class
+                Day2.class,
+                Day4.class
         }
 )
 public class CliCommand2026 {
